@@ -1176,7 +1176,7 @@ tasks.withType<org.jetbrains.kotlin.gradle.targets.js.webpack.KotlinWebpack>().c
     nodeArgs += nodeHeapArg
 }
 
-val nodeVersion = providers.gradleProperty("node.version").getOrElse("24.22.0")
+val nodeVersion = providers.gradleProperty("node.version").getOrElse("24.22.3")
 val wasmNodeVersion = providers.gradleProperty("wasm.node.version").getOrElse(nodeVersion)
 val yarnVersion = providers.gradleProperty("yarn.version").getOrElse("1.22.22")
 val wasmYarnVersion = providers.gradleProperty("wasm.yarn.version").getOrElse(yarnVersion)
